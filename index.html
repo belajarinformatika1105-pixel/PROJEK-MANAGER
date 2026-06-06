@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Toko Rumah | DummyJSON API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+  
+  <div class="header">
+    <h1>🏡 Dasbor Toko Rumah</h1>
+    <p>🌿 Kelola stok dan produk warung digital Anda dengan nyaman</p>
+  </div>
+
+  <div class="card form-card">
+    <form id="productForm">
+      <div class="form-group">
+        <label>🏷️ Nama Produk</label>
+        <input type="text" id="productName" placeholder="Contoh: Kopi Susu Hangat, Kue Rumahan" required autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>💰 Harga Produk (Angka)</label>
+        <input type="number" id="productPrice" placeholder="Contoh: 15000" step="any" required>
+      </div>
+      <div class="button-group">
+        <button type="submit" id="submitBtn" class="primary">✨ Tambah ke Etalase</button>
+        <button type="button" id="cancelEditBtn" class="outline">☕ Batal Edit</button>
+      </div>
+    </form>
+    <div id="formMessage" class="message-area"></div>
+  </div>
+
+  <div class="card" style="padding: 1.2rem 1.5rem;">
+    <h3 style="margin-bottom: 1rem; color: var(--primary-color, #606c38);">🛒 Etalase Produk</h3>
+    <div id="productListContainer">
+      <div class="loading" id="loadingIndicator">⏳ Sedang menata etalase...</div>
+      <div id="productGrid" class="product-grid"></div>
+    </div>
+  </div>
+
+  <footer>
+    🏡 Pengingat: Data ini bersifat sementara (mock API). Jika halaman dimuat ulang, isi etalase akan kembali ke setelan awal.<br>
+    🛠️ Sistem berjalan via Vanilla JS & Fetch API.
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
